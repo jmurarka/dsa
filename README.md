@@ -70,6 +70,7 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/jmurarka/dsa/tree/master/0032-longest-valid-parentheses) |
+| [0053-maximum-subarray](https://github.com/jmurarka/dsa/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jmurarka/dsa/tree/master/0055-jump-game) |
 | [0486-predict-the-winner](https://github.com/jmurarka/dsa/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/jmurarka/dsa/tree/master/0678-valid-parenthesis-string) |
@@ -87,6 +88,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jmurarka/dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/jmurarka/dsa/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jmurarka/dsa/tree/master/0055-jump-game) |
 | [0090-subsets-ii](https://github.com/jmurarka/dsa/tree/master/0090-subsets-ii) |
 | [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
@@ -158,6 +160,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/jmurarka/dsa/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/jmurarka/dsa/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/jmurarka/dsa/tree/master/3739-count-subarrays-with-majority-element-ii) |
