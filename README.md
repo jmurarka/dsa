@@ -74,6 +74,7 @@
 | [0032-longest-valid-parentheses](https://github.com/jmurarka/dsa/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/jmurarka/dsa/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jmurarka/dsa/tree/master/0055-jump-game) |
+| [0152-maximum-product-subarray](https://github.com/jmurarka/dsa/tree/master/0152-maximum-product-subarray) |
 | [0486-predict-the-winner](https://github.com/jmurarka/dsa/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/jmurarka/dsa/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/jmurarka/dsa/tree/master/0877-stone-game) |
@@ -93,6 +94,7 @@
 | [0053-maximum-subarray](https://github.com/jmurarka/dsa/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jmurarka/dsa/tree/master/0055-jump-game) |
 | [0090-subsets-ii](https://github.com/jmurarka/dsa/tree/master/0090-subsets-ii) |
+| [0152-maximum-product-subarray](https://github.com/jmurarka/dsa/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/jmurarka/dsa/tree/master/0229-majority-element-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jmurarka/dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
