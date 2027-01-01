@@ -5,6 +5,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/jmurarka/dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/jmurarka/dsa/tree/master/0560-subarray-sum-equals-k) |
 | [1189-maximum-number-of-balloons](https://github.com/jmurarka/dsa/tree/master/1189-maximum-number-of-balloons) |
@@ -47,6 +48,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/jmurarka/dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/jmurarka/dsa/tree/master/1189-maximum-number-of-balloons) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/jmurarka/dsa/tree/master/2287-rearrange-characters-to-make-target-string) |
@@ -87,6 +89,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jmurarka/dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0055-jump-game](https://github.com/jmurarka/dsa/tree/master/0055-jump-game) |
 | [0090-subsets-ii](https://github.com/jmurarka/dsa/tree/master/0090-subsets-ii) |
+| [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jmurarka/dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/jmurarka/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/jmurarka/dsa/tree/master/0486-predict-the-winner) |
@@ -155,6 +158,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/jmurarka/dsa/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/jmurarka/dsa/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Segment Tree
@@ -192,6 +196,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/jmurarka/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/jmurarka/dsa/tree/master/0628-maximum-product-of-three-numbers) |
 | [1288-remove-covered-intervals](https://github.com/jmurarka/dsa/tree/master/1288-remove-covered-intervals) |
@@ -378,4 +383,8 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/jmurarka/dsa/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/jmurarka/dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/jmurarka/dsa/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
