@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/jmurarka/dsa/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/jmurarka/dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/jmurarka/dsa/tree/master/0560-subarray-sum-equals-k) |
 | [1189-maximum-number-of-balloons](https://github.com/jmurarka/dsa/tree/master/1189-maximum-number-of-balloons) |
@@ -49,6 +50,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/jmurarka/dsa/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/jmurarka/dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/jmurarka/dsa/tree/master/1189-maximum-number-of-balloons) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/jmurarka/dsa/tree/master/2287-rearrange-characters-to-make-target-string) |
@@ -92,6 +94,7 @@
 | [0055-jump-game](https://github.com/jmurarka/dsa/tree/master/0055-jump-game) |
 | [0090-subsets-ii](https://github.com/jmurarka/dsa/tree/master/0090-subsets-ii) |
 | [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/jmurarka/dsa/tree/master/0229-majority-element-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jmurarka/dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/jmurarka/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/jmurarka/dsa/tree/master/0486-predict-the-winner) |
@@ -200,6 +203,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/jmurarka/dsa/tree/master/0229-majority-element-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/jmurarka/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/jmurarka/dsa/tree/master/0628-maximum-product-of-three-numbers) |
 | [1288-remove-covered-intervals](https://github.com/jmurarka/dsa/tree/master/1288-remove-covered-intervals) |
@@ -390,4 +394,5 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/jmurarka/dsa/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
