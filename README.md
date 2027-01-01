@@ -133,6 +133,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/jmurarka/dsa/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/jmurarka/dsa/tree/master/0540-single-element-in-a-sorted-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/jmurarka/dsa/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/jmurarka/dsa/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -397,4 +398,8 @@
 | ------- |
 | [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/jmurarka/dsa/tree/master/0229-majority-element-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jmurarka/dsa/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
