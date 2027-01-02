@@ -93,6 +93,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jmurarka/dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/jmurarka/dsa/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jmurarka/dsa/tree/master/0055-jump-game) |
+| [0075-sort-colors](https://github.com/jmurarka/dsa/tree/master/0075-sort-colors) |
 | [0090-subsets-ii](https://github.com/jmurarka/dsa/tree/master/0090-subsets-ii) |
 | [0152-maximum-product-subarray](https://github.com/jmurarka/dsa/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
@@ -205,6 +206,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/jmurarka/dsa/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/jmurarka/dsa/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/jmurarka/dsa/tree/master/0229-majority-element-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/jmurarka/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -306,6 +308,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jmurarka/dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/jmurarka/dsa/tree/master/0075-sort-colors) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/jmurarka/dsa/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/jmurarka/dsa/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/jmurarka/dsa/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -402,4 +405,12 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/jmurarka/dsa/tree/master/0278-first-bad-version) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/jmurarka/dsa/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/jmurarka/dsa/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
