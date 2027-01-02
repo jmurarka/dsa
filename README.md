@@ -92,6 +92,7 @@
 | ------- |
 | [0015-3sum](https://github.com/jmurarka/dsa/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jmurarka/dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/jmurarka/dsa/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/jmurarka/dsa/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jmurarka/dsa/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/jmurarka/dsa/tree/master/0075-sort-colors) |
@@ -311,6 +312,7 @@
 | ------- |
 | [0015-3sum](https://github.com/jmurarka/dsa/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jmurarka/dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/jmurarka/dsa/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/jmurarka/dsa/tree/master/0075-sort-colors) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/jmurarka/dsa/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/jmurarka/dsa/tree/master/3534-path-existence-queries-in-a-graph-ii) |
